@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Pedidos Marenostrum",
+  "description": "Una aplicación de muestra para gestionar listas de pedidos diarios, con una base de datos simulada de clientes y productos para una empresa de pescado.",
+  "requestFramePermissions": []
+}
